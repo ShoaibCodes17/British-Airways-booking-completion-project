@@ -1,6 +1,6 @@
 # British Airways Booking Completion Project
 
-![Unlocking Booking Conversion](assets/booking-conversion-cover.svg)
+![Unlocking Booking Conversion](assets/Introduction.png)
 
 A clean presentation project that explains why many flight bookings are left unfinished and how British Airways can improve booking completion.
 
