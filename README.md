@@ -34,7 +34,7 @@ This dashboard highlights the most important numbers, including total bookings, 
 
 ### 3. Channel Conversion
 
-![Channel Conversion](assets/channel-conversion.png)
+![Channel Conversion](assets/channelconversion.png)
 
 This dashboard compares booking completion by channel and shows that mobile has a clear conversion gap compared with internet bookings.
 
