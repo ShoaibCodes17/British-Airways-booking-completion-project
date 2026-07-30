@@ -34,7 +34,7 @@ This dashboard highlights the most important numbers, including total bookings, 
 
 ### 3. Channel Conversion
 
-![Channel Conversion](assets/channel-conversion.png)
+![Channel Conversion](assets/channel-conversions.png)
 
 This dashboard compares booking completion by channel and shows that mobile has a clear conversion gap compared with internet bookings.
 
@@ -52,13 +52,13 @@ This dashboard shows how route length and customer origin affect conversion, hel
 
 ### 6. Customer Drop-Off Reasons
 
-![Customer Drop-Off Reasons](assets/customer-drop-off-reason.png)
+![Customer Drop-Off Reasons](assets/customer-dropoff-reason.png)
 
 This dashboard explains the likely reasons customers abandon bookings, such as mobile friction, delayed intent, price uncertainty, and localization gaps.
 
 ### 7. Prioritized Recommendations
 
-![Prioritized Recommendations](assets/actionable-recommendation.png)
+![Prioritized Recommendations](assets/actionable-recommendations.png)
 
 This dashboard lists the highest-impact actions first, making it easy to see which improvements should be handled before others.
 
