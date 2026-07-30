@@ -2,6 +2,8 @@
 
 ![Unlocking Booking Conversion](assets/Introduction.png)
 
+**Unlocking Booking Conversion** introduces the project and sets the main focus: improving the booking completion rate through clear, targeted insights.
+
 A clean presentation project that explains why many flight bookings are left unfinished and how British Airways can improve booking completion.
 
 The deck turns booking data into simple insights, practical actions, and easy-to-read business recommendations.
@@ -22,17 +24,43 @@ This project focuses on booking conversion analysis across:
 
 From 50,000 bookings analyzed, only **14.96%** were completed. The project highlights where customers drop off and what actions can help recover lost bookings.
 
-## Templates Included
+## Dashboard Templates
 
-| Template | Brief Explanation |
-| --- | --- |
-| **Unlocking Booking Conversion** | Opening slide that introduces the booking completion problem and the purpose of the analysis. |
-| **Headline Summary** | Shows the main numbers: total bookings, completion rate, drop-off rate, and top market performance. |
-| **Channel Conversion** | Compares mobile and internet booking performance, showing mobile as the biggest improvement area. |
-| **Trip Type & Lead Time** | Explains how trip type and booking timing affect completion rates. |
-| **Flight Duration & Geography** | Highlights how route length and customer location influence conversion. |
-| **Customer Drop-Off Reasons** | Summarizes the main behavioral reasons customers abandon bookings. |
-| **Prioritized Recommendations** | Lists the highest-impact actions to improve completion, starting with mobile checkout fixes. |
+### 2. Headline Summary
+
+![Headline Summary](assets/the-headline.png)
+
+This dashboard highlights the most important numbers, including total bookings, completion rate, drop-off rate, and the strongest market result.
+
+### 3. Channel Conversion
+
+![Channel Conversion](assets/channel-conversion.png)
+
+This dashboard compares booking completion by channel and shows that mobile has a clear conversion gap compared with internet bookings.
+
+### 4. Trip Type & Lead Time
+
+![Trip Type and Lead Time](assets/trip-type.png)
+
+This dashboard explains how booking behavior changes by trip type and how early or late customers book before travel.
+
+### 5. Flight Duration & Geography
+
+![Flight Duration and Geography](assets/flight-duration-and-geography.png)
+
+This dashboard shows how route length and customer origin affect conversion, helping identify strong and weak markets.
+
+### 6. Customer Drop-Off Reasons
+
+![Customer Drop-Off Reasons](assets/customer-drop-off-reason.png)
+
+This dashboard explains the likely reasons customers abandon bookings, such as mobile friction, delayed intent, price uncertainty, and localization gaps.
+
+### 7. Prioritized Recommendations
+
+![Prioritized Recommendations](assets/actionable-recommendation.png)
+
+This dashboard lists the highest-impact actions first, making it easy to see which improvements should be handled before others.
 
 ## Main Recommendations
 
@@ -63,3 +91,4 @@ This project is useful for:
 ## Goal
 
 To make booking data easy to understand and turn it into practical actions that can increase completed bookings.
+
