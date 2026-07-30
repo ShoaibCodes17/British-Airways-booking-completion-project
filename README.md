@@ -58,7 +58,7 @@ This dashboard explains the likely reasons customers abandon bookings, such as m
 
 ### 7. Prioritized Recommendations
 
-![Prioritized Recommendations](assets/actionable-recommendations.png)
+![Prioritized Recommendations](assets/actionable-recomendations.png)
 
 This dashboard lists the highest-impact actions first, making it easy to see which improvements should be handled before others.
 
