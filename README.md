@@ -68,15 +68,7 @@ This dashboard lists the highest-impact actions first, making it easy to see whi
 2. Recover abandoned bookings with reminders.
 3. Personalize offers by trip type and timing.
 4. Promote useful add-ons during checkout.
-5. Localize payment and checkout experiences for stronger markets.
-
-## Project Style
-
-- Minimal layout
-- Clear business language
-- Simple charts and metrics
-- Short recommendations
-- Reader-friendly presentation flow
+5. Localize payment and checkout experiences for stronger markets
 
 ## Use Case
 
