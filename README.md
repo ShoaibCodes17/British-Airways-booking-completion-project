@@ -46,7 +46,7 @@ This dashboard explains how booking behavior changes by trip type and how early 
 
 ### 5. Flight Duration & Geography
 
-![Flight Duration and Geography](assets/flight-duration-and-geography.png)
+![Flight Duration and Geography](assets/Flight-duration-and-geography.png)
 
 This dashboard shows how route length and customer origin affect conversion, helping identify strong and weak markets.
 
