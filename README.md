@@ -62,14 +62,6 @@ This dashboard explains the likely reasons customers abandon bookings, such as m
 
 This dashboard lists the highest-impact actions first, making it easy to see which improvements should be handled before others.
 
-## Main Recommendations
-
-1. Simplify mobile checkout.
-2. Recover abandoned bookings with reminders.
-3. Personalize offers by trip type and timing.
-4. Promote useful add-ons during checkout.
-5. Localize payment and checkout experiences for stronger markets
-
 ## Use Case
 
 This project is useful for:
